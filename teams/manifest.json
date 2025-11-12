@@ -1,0 +1,44 @@
+{
+    "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.16/MicrosoftTeams.schema.json",
+    "manifestVersion": "1.16",
+    "id": "govsign-app-id",
+    "version": "1.0.0",
+    "packageName": "com.govsign.app",
+    "developer": {
+        "name": "Your Name or Org",
+        "websiteUrl": "https://yourdomain.com",
+        "privacyUrl": "https://yourdomain.com/privacy",
+        "termsOfUseUrl": "https://yourdomain.com/terms"
+    },
+    "name": {
+        "short": "GOVSign",
+        "full": "GOVSign – Internal Document Signing"
+    },
+    "description": {
+        "short": "Sign internal documents securely",
+        "full": "GOVSign enables internal document signing workflows using Microsoft Teams and Fluent UI."
+    },
+    "icons": {
+        "outline": "outline-icon.png",
+        "color": "color-icon.png"
+    },
+    "accentColor": "#0078D4",
+    "staticTabs": [
+        {
+            "entityId": "govsignTab",
+            "name": "GOVSign",
+            "contentUrl": "https://yourdomain.com",
+            "websiteUrl": "https://yourdomain.com",
+            "scopes": [
+                "personal"
+            ]
+        }
+    ],
+    "permissions": [
+        "identity",
+        "messageTeamMembers"
+    ],
+    "validDomains": [
+        "yourdomain.com"
+    ]
+}
